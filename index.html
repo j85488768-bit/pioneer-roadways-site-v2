@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pioneer Roadways • Flatbed & Stepdeck Hauling</title>
+  <meta name="description" content="Pioneer Roadways — reliable flatbed & stepdeck hauling for construction and industrial freight. Direct, on-time, broker-free.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="container row">
+    <div class="brand">
+      <span class="logo">🚚</span>
+      <strong>Pioneer Roadways</strong>
+    </div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#lanes">Lanes</a>
+      <a href="#equipment">Equipment</a>
+      <div class="dropdown">
+        <button class="dropbtn">More ▾</button>
+        <div class="dropdown-content">
+          <a href="#" title="Coming soon">Photography</a>
+          <a href="#" title="Coming soon">Classical Music</a>
+          <a href="#" title="Coming soon">Guitar Shops</a>
+          <a href="#" title="Coming soon">Books & Notes</a>
+        </div>
+      </div>
+      <a href="#contact" class="cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Flatbed &amp; Stepdeck Hauling — <span class="accent">On Time.</span> No Games.</h1>
+    <p class="lead">Direct, reliable deliveries for construction materials and industrial freight. Talk to the driver, not a broker.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="tel:+1-555-123-4567">📞 (555) 123-4567</a>
+      <a class="btn ghost" href="#contact">Send Request</a>
+    </div>
+    <div class="badges">
+      <span>USDOT: <b>0000000</b></span>
+      <span>MC: <b>000000</b></span>
+      <span>Insured • 1M/100k</span>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container grid-3">
+    <div class="card">
+      <h3>Flatbed Logistics</h3>
+      <p>Steel, lumber, panels, rebar, coils. Clear comms, clean securement, jobsite aware.</p>
+    </div>
+    <div class="card">
+      <h3>Machinery &amp; Skids</h3>
+      <p>Loaders, generators, compressors, palletized equipment. Tarping available on request.</p>
+    </div>
+    <div class="card">
+      <h3>Direct &amp; Broker‑Free</h3>
+      <p>Work directly with the driver. Transparent scheduling and honest ETAs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="lanes" class="section alt">
+  <div class="container">
+    <h2>Primary Lanes</h2>
+    <ul class="pill-list">
+      <li>NY • PA • OH • MI</li>
+      <li>Northeast ↔ Midwest</li>
+      <li>Regional day &amp; overnight</li>
+    </ul>
+    <p class="muted">Ask about other lanes — if we can’t take it, we’ll point you to a trusted carrier.</p>
+  </div>
+</section>
+
+<section id="equipment" class="section">
+  <div class="container grid-3">
+    <div class="card">
+      <h3>53' Stepdeck</h3>
+      <p>10' top • 43' bottom • ramps on request • dunnage onboard.</p>
+    </div>
+    <div class="card">
+      <h3>Securement</h3>
+      <p>Chains &amp; binders • edge protectors • coil racks • pipe stakes • tarps.</p>
+    </div>
+    <div class="card">
+      <h3>Compliance</h3>
+      <p>ELD compliant • clean inspections • current medical &amp; endorsements.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="container contact">
+    <h2>Request a Quote</h2>
+    <p class="muted">Prefer email or phone? Call <a href="tel:+1-555-123-4567">(555) 123-4567</a> or write <a href="mailto:dispatch@pioneerroadways.com">dispatch@pioneerroadways.com</a>.</p>
+
+    <!-- Formspree-ready contact form: replace YOUR_FORMSPREE_ID below -->
+    <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="quote-form" id="quoteForm">
+      <div class="grid-2">
+        <label>
+          Contact Name*
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Company
+          <input type="text" name="company">
+        </label>
+        <label>
+          Email*
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone">
+        </label>
+      </div>
+      <label>
+        Origin → Destination*
+        <input type="text" name="route" placeholder="Buffalo, NY → Toledo, OH" required>
+      </label>
+      <div class="grid-2">
+        <label>
+          Commodity*
+          <input type="text" name="commodity" placeholder="Steel beams" required>
+        </label>
+        <label>
+          Weight (lbs)*
+          <input type="number" name="weight" required>
+        </label>
+      </div>
+      <label>
+        Ready Date
+        <input type="date" name="ready_date">
+      </label>
+      <label>
+        Notes
+        <textarea name="notes" rows="4" placeholder="Special instructions, tarps, delivery window, etc."></textarea>
+      </label>
+
+      <!-- Anti-spam honeypot -->
+      <input type="text" name="_gotcha" style="display:none">
+
+      <!-- Optional: redirect after submit -->
+      <input type="hidden" name="_subject" value="New Quote Request — Pioneer Roadways">
+      <input type="hidden" name="_format" value="plain">
+
+      <button class="btn primary" type="submit">Send Request</button>
+      <p class="privacy">By sending, you agree to be contacted about this shipment. We never sell or share your info.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container row">
+    <div>© <span id="y"></span> Pioneer Roadways</div>
+    <div class="muted">MC/Authority on file • Fully insured</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
